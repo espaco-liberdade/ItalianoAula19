@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 19</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-link {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      text-decoration: none;
+      font-size: 1.3em;
+      display: inline-block;
+      margin-top: 5px;
+      color: #CD212A;
+      transition: transform 0.2s;
+    }
+    .audio-link:hover {
+        transform: scale(1.2);
+    }
+    .audio-link:focus {
+        outline: none;
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 19: A Rotina com as Crianças 🇮🇹<br>(La Routine con i Bambini)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Bem-vindo(a) à aula 19. Hoje vamos explorar o mundo vibrante da rotina infantil na Itália, desde a ida à escola (<em>la scuola</em>) até as brincadeiras (<em>i giochi</em>) da tarde. Este tema nos dará a oportunidade de consolidar o vocabulário da rotina e aprender uma ferramenta gramatical essencial para descrever hábitos: as <strong>expressões de frequência</strong>. Você aprenderá a dizer "sempre", "às vezes", "nunca", etc., tornando suas descrições muito mais precisas e naturais. Ao final desta aula, você será capaz de descrever a rotina de uma criança ou a sua própria com muito mais detalhes. <em>Siete pronti a tornare bambini per un giorno?</em> (Estão prontos para voltar a ser crianças por um dia?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Escola e Brincadeiras</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>L'asilo (nido)</strong> <button class="audio-link" onclick="playAudio('L\'asilo')">🔊</button></td>
+    <td>A creche / O jardim de infância<br><span class="ipa">/laˈzi.lo/</span><br><span class="pronuncia-guia">(La-ZÍ-lo)</span></td>
+    <td><strong>Il disegno</strong> <button class="audio-link" onclick="playAudio('Il disegno')">🔊</button></td>
+    <td>O desenho<br><span class="ipa">/il diˈzeɲ.ɲo/</span><br><span class="pronuncia-guia">(Il di-ZÊ-nho)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La scuola elementare</strong> <button class="audio-link" onclick="playAudio('La scuola elementare')">🔊</button></td>
+    <td>O ensino fundamental I<br><span class="ipa">/la ˈskwɔ.la e.le.menˈta.re/</span><br><span class="pronuncia-guia">(La SKUÔ-la e-le-men-TÁ-re)</span></td>
+    <td><strong>Colorare</strong> <button class="audio-link" onclick="playAudio('Colorare')">🔊</button></td>
+    <td>Colorir<br><span class="ipa">/ko.loˈra.re/</span><br><span class="pronuncia-guia">(Co-lo-RÁ-re)</span></td>
+  </tr>
+  <tr>
+    <td><strong>La mensa</strong> <button class="audio-link" onclick="playAudio('La mensa')">🔊</button></td>
+    <td>O refeitório<br><span class="ipa">/la ˈmɛn.sa/</span><br><span class="pronuncia-guia">(La MÊN-sa)</span></td>
+    <td><strong>La ricreazione</strong> <button class="audio-link" onclick="playAudio('La ricreazione')">🔊</button></td>
+    <td>O recreio, o intervalo<br><span class="ipa">/la ri.kre.atˈtsjo.ne/</span><br><span class="pronuncia-guia">(La ri-cre-a-TSIÔ-ne)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il compagno di classe</strong> <button class="audio-link" onclick="playAudio('Il compagno di classe')">🔊</button></td>
+    <td>O colega de classe<br><span class="ipa">/il komˈpaɲ.ɲo di ˈklas.se/</span><br><span class="pronuncia-guia">(Il com-PÁ-nho di CLÁS-se)</span></td>
+    <td><strong>Il parco giochi</strong> <button class="audio-link" onclick="playAudio('Il parco giochi')">🔊</button></td>
+    <td>O parquinho<br><span class="ipa">/il ˈpar.ko ˈdʒɔ.ki/</span><br><span class="pronuncia-guia">(Il PÁR-co DJÓ-ki)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'ora di lezione</strong> <button class="audio-link" onclick="playAudio('L\'ora di lezione')">🔊</button></td>
+    <td>O tempo de aula<br><span class="ipa">/ˈlo.ra di letˈtsjo.ne/</span><br><span class="pronuncia-guia">(LÔ-ra di le-TSIÔ-ne)</span></td>
+    <td><strong>L'altalena</strong> <button class="audio-link" onclick="playAudio('L\'altalena')">🔊</button></td>
+    <td>O balanço<br><span class="ipa">/lal.taˈle.na/</span><br><span class="pronuncia-guia">(Lal-ta-LÊ-na)</span></td>
+  </tr>
+   <tr>
+    <td><strong>I compiti (a casa)</strong> <button class="audio-link" onclick="playAudio('I compiti')">🔊</button></td>
+    <td>Os deveres de casa<br><span class="ipa">/i ˈkom.pi.ti/</span><br><span class="pronuncia-guia">(I CÔM-pi-ti)</span></td>
+    <td><strong>Lo scivolo</strong> <button class="audio-link" onclick="playAudio('Lo scivolo')">🔊</button></td>
+    <td>O escorregador<br><span class="ipa">/lo ˈʃi.vo.lo/</span><br><span class="pronuncia-guia">(Lo SHÍ-vo-lo)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Imparare</strong> <button class="audio-link" onclick="playAudio('Imparare')">🔊</button></td>
+    <td>Aprender<br><span class="ipa">/im.paˈra.re/</span><br><span class="pronuncia-guia">(Im-pa-RÁ-re)</span></td>
+    <td><strong>Il cartone animato</strong> <button class="audio-link" onclick="playAudio('Il cartone animato')">🔊</button></td>
+    <td>O desenho animado<br><span class="ipa">/il karˈto.ne a.niˈma.to/</span><br><span class="pronuncia-guia">(Il car-TÔ-ne a-ni-MÁ-to)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Insegnare</strong> <button class="audio-link" onclick="playAudio('Insegnare')">🔊</button></td>
+    <td>Ensinar<br><span class="ipa">/in.seɲˈɲa.re/</span><br><span class="pronuncia-guia">(In-se-NHÁ-re)</span></td>
+    <td><strong>La favola della buonanotte</strong> <button class="audio-link" onclick="playAudio('La favola della buonanotte')">🔊</button></td>
+    <td>A história para dormir<br><span class="ipa">/la ˈfa.vo.la ˈdel.la ˌbwɔ.naˈnɔt.te/</span><br><span class="pronuncia-guia">(La FÁ-vo-la DÉL-la buo-na-NÓT-te)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Portare</strong> <button class="audio-link" onclick="playAudio('Portare')">🔊</button></td>
+    <td>Levar<br><span class="ipa">/porˈta.re/</span><br><span class="pronuncia-guia">(Por-TÁ-re)</span></td>
+    <td><strong>Rumoroso</strong> <button class="audio-link" onclick="playAudio('Rumoroso')">🔊</button></td>
+    <td>Barulhento<br><span class="ipa">/ru.moˈro.zo/</span><br><span class="pronuncia-guia">(Ru-mo-RÔ-zo)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Prendere</strong> <button class="audio-link" onclick="playAudio('Prendere')">🔊</button></td>
+    <td>Pegar, Buscar (crianças)<br><span class="ipa">/ˈprɛn.de.re/</span><br><span class="pronuncia-guia">(PRÊN-de-re)</span></td>
+    <td><strong>Tranquillo</strong> <button class="audio-link" onclick="playAudio('Tranquillo')">🔊</button></td>
+    <td>Tranquilo, Calmo<br><span class="ipa">/tranˈkwil.lo/</span><br><span class="pronuncia-guia">(Tran-QUÍL-lo)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 Verbos Comuns da Rotina Infantil</h4>
+  <p>Muitos verbos usados para descrever a rotina das crianças são verbos regulares da primeira conjugação (<strong>-ARE</strong>), que você já conhece. Vamos revisar a conjugação no presente e ver como se aplicam a este tema.</p>
+   <table>
+    <tr><th>Infinitivo</th><th>Io gioco</th><th>Tu giochi</th><th>Lui/Lei gioca</th><th>Noi giochiamo</th><th>Voi giocate</th><th>Loro giocano</th></tr>
+    <tr><td><strong>Giocare</strong> (Brincar)</td><td>gioc<strong>o</strong></td><td>gioc<strong>hi</strong></td><td>gioc<strong>a</strong></td><td>gioch<strong>iamo</strong></td><td>gioc<strong>ate</strong></td><td>gioc<strong>ano</strong></td></tr>
+    <tr><td><strong>Studiare</strong> (Estudar)</td><td>studi<strong>o</strong></td><td>stud<strong>i</strong></td><td>studi<strong>a</strong></td><td>stud<strong>iamo</strong></td><td>stud<strong>iate</strong></td><td>studi<strong>ano</strong></td></tr>
+    <tr><td><strong>Disegnare</strong> (Desenhar)</td><td>disegn<strong>o</strong></td><td>disegn<strong>i</strong></td><td>disegn<strong>a</strong></td><td>disegn<strong>iamo</strong></td><td>disegn<strong>ate</strong></td><td>disegn<strong>ano</strong></td></tr>
+    <tr><td><strong>Guardare</strong> (Assistir)</td><td>guard<strong>o</strong></td><td>guard<strong>i</strong></td><td>guard<strong>a</strong></td><td>guard<strong>iamo</strong></td><td>guard<strong>ate</strong></td><td>guard<strong>ano</strong></td></tr>
+  </table>
+  <p><strong>Atenção à ortografia:</strong> Verbos terminados em <strong>-CARE</strong> e <strong>-GARE</strong> (como <em>giocare</em>) adicionam um <strong>'h'</strong> nas formas "tu" e "noi" para manter o som de "k" e "g" (<em>gio<strong>chi</strong>, gio<strong>chiamo</strong></em>).</p>
+</div>
+
+<div class="nota-gramatical">
+    <h4>💡 Expressões de Frequência (Espressioni di Frequenza)</h4>
+    <p>Para descrever hábitos e rotinas, usamos advérbios e expressões de frequência. A posição mais comum para os advérbios de uma só palavra é <strong>depois do verbo</strong>.</p>
+    <table>
+        <tr><th>Expressão + Áudio</th><th>Tradução</th><th>Posição Típica</th><th>Exemplo + Áudio</th></tr>
+        <tr><td><strong>Sempre</strong> <button class="audio-link" onclick="playAudio('Sempre')">🔊</button></td><td>Sempre</td><td>Depois do verbo</td><td>Vado <strong>sempre</strong> a scuola a piedi. <button class="audio-link" onclick="playAudio('Vado sempre a scuola a piedi.')">🔊</button></td></tr>
+        <tr><td><strong>Spesso / Sovente</strong> <button class="audio-link" onclick="playAudio('Spesso')">🔊</button></td><td>Frequentemente</td><td>Depois do verbo</td><td>Mio figlio gioca <strong>spesso</strong> con i suoi amici. <button class="audio-link" onclick="playAudio('Mio figlio gioca spesso con i suoi amici.')">🔊</button></td></tr>
+        <tr><td><strong>Di solito</strong> <button class="audio-link" onclick="playAudio('Di solito')">🔊</button></td><td>Geralmente</td><td>Início ou fim da frase</td><td><strong>Di solito</strong>, facciamo i compiti dopo la merenda. <button class="audio-link" onclick="playAudio('Di solito, facciamo i compiti dopo la merenda.')">🔊</button></td></tr>
+        <tr><td><strong>Qualche volta</strong> <button class="audio-link" onclick="playAudio('Qualche volta')">🔊</button></td><td>Às vezes</td><td>Início ou fim da frase</td><td><strong>Qualche volta</strong> guardiamo i cartoni animati. <button class="audio-link" onclick="playAudio('Qualche volta guardiamo i cartoni animati.')">🔊</button></td></tr>
+        <tr><td><strong>Raramente</strong> <button class="audio-link" onclick="playAudio('Raramente')">🔊</button></td><td>Raramente</td><td>Depois do verbo</td><td>Mia figlia mangia <strong>raramente</strong> la verdura. <button class="audio-link" onclick="playAudio('Mia figlia mangia raramente la verdura.')">🔊</button></td></tr>
+        <tr><td><strong>Mai</strong> <button class="audio-link" onclick="playAudio('Mai')">🔊</button></td><td>Nunca</td><td>Depois do verbo (com `non` antes)</td><td>Lui <strong>non</strong> arriva <strong>mai</strong> in ritardo. <button class="audio-link" onclick="playAudio('Lui non arriva mai in ritardo.')">🔊</button></td></tr>
+        <tr><td><strong>Ogni giorno/mattina...</strong> <button class="audio-link" onclick="playAudio('Ogni giorno')">🔊</button></td><td>Todo dia/manhã...</td><td>Início ou fim da frase</td><td><strong>Ogni giorno</strong> porto i bambini a scuola. <button class="audio-link" onclick="playAudio('Ogni giorno porto i bambini a scuola.')">🔊</button></td></tr>
+    </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. I bambini si svegliano sempre presto. <button class="audio-link" onclick="playAudio('I bambini si svegliano sempre presto.')">🔊</button></td><td><span class="ipa">/i bamˈbi.ni si ˈzveʎ.ʎa.no ˈsɛm.pre ˈprɛ.sto/</span><br><span class="pronuncia-guia">(I bam-BÍ-ni si ZVÉ-lha-no SÊM-pre PRÉS-to)</span></td><td>As crianças acordam sempre cedo.</td></tr>
+    <tr><td>2. Di solito, fanno colazione con latte e cereali. <button class="audio-link" onclick="playAudio('Di solito, fanno colazione con latte e cereali.')">🔊</button></td><td><span class="ipa">/di ˈsɔ.li.to ˈfan.no ko.latˈtsjo.ne kon ˈlat.te e tʃe.reˈa.li/</span><br><span class="pronuncia-guia">(Di SÓ-li-to, FÁN-no co-la-TSIÔ-ne con LÁT-te e tche-re-Á-li)</span></td><td>Geralmente, elas tomam café da manhã com leite e cereais.</td></tr>
+    <tr><td>3. Dopo devono lavarsi i denti. <button class="audio-link" onclick="playAudio('Dopo devono lavarsi i denti.')">🔊</button></td><td><span class="ipa">/ˈdɔ.po ˈde.vo.no laˈvar.si i ˈdɛn.ti/</span><br><span class="pronuncia-guia">(DÔ-po DÊ-vo-no la-VÁR-si i DÊN-ti)</span></td><td>Depois elas têm que escovar os dentes.</td></tr>
+    <tr><td>4. Mio figlio non vuole mai mettersi le scarpe. <button class="audio-link" onclick="playAudio('Mio figlio non vuole mai mettersi le scarpe.')">🔊</button></td><td><span class="ipa">/ˈmi.o ˈfiʎ.ʎo non ˈvwɔ.le ˈmai ˈmet.ter.si le ˈskar.pe/</span><br><span class="pronuncia-guia">(MÍ-o FÍ-lho non VUÔ-le MÁI MÉT-ter-si le SCÁR-pe)</span></td><td>Meu filho nunca quer calçar os sapatos.</td></tr>
+    <tr><td>5. Ogni mattina li porto all'asilo. <button class="audio-link" onclick="playAudio('Ogni mattina li porto all\'asilo.')">🔊</button></td><td><span class="ipa">/ˈoɲ.ɲi matˈti.na li ˈpɔr.to al.laˈzi.lo/</span><br><span class="pronuncia-guia">(Ô-nhi mat-TÍ-na li PÓR-to al-la-ZÍ-lo)</span></td><td>Toda manhã eu os levo para a creche.</td></tr>
+    <tr><td>6. A scuola imparano a leggere e scrivere. <button class="audio-link" onclick="playAudio('A scuola imparano a leggere e scrivere.')">🔊</button></td><td><span class="ipa">/a ˈskwɔ.la imˈpa.ra.no a ˈlɛd.dʒe.re e ˈskri.ve.re/</span><br><span class="pronuncia-guia">(A SKUÔ-la im-PÁ-ra-no a LÉ-dje-re e SCRÍ-ve-re)</span></td><td>Na escola eles aprendem a ler e a escrever.</td></tr>
+    <tr><td>7. Giocano spesso con i loro compagni di classe. <button class="audio-link" onclick="playAudio('Giocano spesso con i loro compagni di classe.')">🔊</button></td><td><span class="ipa">/ˈdʒɔ.ka.no ˈspes.so kon i ˈlo.ro komˈpaɲ.ɲi di ˈklas.se/</span><br><span class="pronuncia-guia">(DJÓ-ca-no SPÉS-so con i LÔ-ro com-PÁ-nhi di CLÁS-se)</span></td><td>Eles brincam frequentemente com seus colegas de classe.</td></tr>
+    <tr><td>8. Durante la ricreazione, corrono sempre in cortile. <button class="audio-link" onclick="playAudio('Durante la ricreazione, corrono sempre in cortile.')">🔊</button></td><td><span class="ipa">/duˈran.te la ri.kre.atˈtsjo.ne ˈkor.ro.no ˈsɛm.pre in korˈti.le/</span><br><span class="pronuncia-guia">(Du-RÁN-te la ri-cre-a-TSIÔ-ne, CÓR-ro-no SÊM-pre in cor-TÍ-le)</span></td><td>Durante o recreio, eles sempre correm no pátio.</td></tr>
+    <tr><td>9. A pranzo mangiano alla mensa della scuola. <button class="audio-link" onclick="playAudio('A pranzo mangiano alla mensa della scuola.')">🔊</button></td><td><span class="ipa">/a ˈpran.dzo ˈman.dʒa.no ˈal.la ˈmɛn.sa ˈdel.la ˈskwɔ.la/</span><br><span class="pronuncia-guia">(A PRÁN-dzo MÁN-dja-no ÁL-la MÊN-sa DÉL-la SKUÔ-la)</span></td><td>No almoço eles comem no refeitório da escola.</td></tr>
+    <tr><td>10. Qualche volta non gli piace il cibo. <button class="audio-link" onclick="playAudio('Qualche volta non gli piace il cibo.')">🔊</button></td><td><span class="ipa">/ˈkwal.ke ˈvɔl.ta non ʎi ˈpja.tʃe il ˈtʃi.bo/</span><br><span class="pronuncia-guia">(QUÁL-ke VÓL-ta non lhi PIÁ-tche il TCHÍ-bo)</span></td><td>Às vezes eles não gostam da comida.</td></tr>
+    <tr><td>11. Vado a prendere mia figlia alle quattro. <button class="audio-link" onclick="playAudio('Vado a prendere mia figlia alle quattro.')">🔊</button></td><td><span class="ipa">/ˈva.do a ˈprɛn.de.re ˈmi.a ˈfiʎ.ʎa ˈal.le ˈkwat.tro/</span><br><span class="pronuncia-guia">(VÁ-do a PRÊN-de-re MÍ-a FÍ-lha ÁL-le QUÁT-tro)</span></td><td>Vou buscar minha filha às quatro.</td></tr>
+    <tr><td>12. Dopo la scuola, di solito facciamo merenda. <button class="audio-link" onclick="playAudio('Dopo la scuola, di solito facciamo merenda.')">🔊</button></td><td><span class="ipa">/ˈdɔ.po la ˈskwɔ.la di ˈsɔ.li.to fatˈtʃa.mo meˈɾɛn.da/</span><br><span class="pronuncia-guia">(DÔ-po la SKUÔ-la, di SÓ-li-to fa-TCHÁ-mo me-RÊN-da)</span></td><td>Depois da escola, geralmente lanchamos.</td></tr>
+    <tr><td>13. Poi devono fare i compiti. <button class="audio-link" onclick="playAudio('Poi devono fare i compiti.')">🔊</button></td><td><span class="ipa">/ˈpɔi ˈde.vo.no ˈfa.re i ˈkom.pi.ti/</span><br><span class="pronuncia-guia">(Pói DÊ-vo-no FÁ-re i CÔM-pi-ti)</span></td><td>Depois eles têm que fazer as tarefas de casa.</td></tr>
+    <tr><td>14. Raramente finiscono in tempo. <button class="audio-link" onclick="playAudio('Raramente finiscono in tempo.')">🔊</button></td><td><span class="ipa">/ra.raˈmen.te fiˈni.sko.no in ˈtɛm.po/</span><br><span class="pronuncia-guia">(Ra-ra-MÊN-te fi-NÍS-co-no in TÊM-po)</span></td><td>Raramente eles terminam a tempo.</td></tr>
+    <tr><td>15. Se fanno i bravi, possono guardare i cartoni animati. <button class="audio-link" onclick="playAudio('Se fanno i bravi, possono guardare i cartoni animati.')">🔊</button></td><td><span class="ipa">/se ˈfan.no i ˈbra.vi ˈpɔs.so.no ɡwarˈda.re i karˈto.ni a.niˈma.ti/</span><br><span class="pronuncia-guia">(Se FÁN-no i BRÁ-vi, PÓS-so-no guar-DÁ-re i car-TÔ-ni a-ni-MÁ-ti)</span></td><td>Se eles se comportam, podem assistir aos desenhos animados.</td></tr>
+    <tr><td>16. Giocano spesso con i loro giocattoli. <button class="audio-link" onclick="playAudio('Giocano spesso con i loro giocattoli.')">🔊</button></td><td><span class="ipa">/ˈdʒɔ.ka.no ˈspes.so kon i ˈlo.ro dʒoˈkat.to.li/</span><br><span class="pronuncia-guia">(DJÓ-ca-no SPÉS-so con i LÔ-ro djo-CÁT-to-li)</span></td><td>Eles brincam frequentemente com seus brinquedos.</td></tr>
+    <tr><td>17. Mia figlia disegna tutto il pomeriggio. <button class="audio-link" onclick="playAudio('Mia figlia disegna tutto il pomeriggio.')">🔊</button></td><td><span class="ipa">/ˈmi.a ˈfiʎ.ʎa diˈzeɲ.ɲa ˈtut.to il po.meˈrid.dʒo/</span><br><span class="pronuncia-guia">(MÍ-a FÍ-lha di-ZÊ-nha TÚT-to il po-me-RÍ-djo)</span></td><td>Minha filha desenha a tarde toda.</td></tr>
+    <tr><td>18. Mio figlio, invece, non disegna mai. <button class="audio-link" onclick="playAudio('Mio figlio, invece, non disegna mai.')">🔊</button></td><td><span class="ipa">/ˈmi.o ˈfiʎ.ʎo inˈve.tʃe non diˈzeɲ.ɲa ˈmai/</span><br><span class="pronuncia-guia">(MÍ-o FÍ-lho, in-VÊ-tche, non di-ZÊ-nha MÁI)</span></td><td>Meu filho, por outro lado, nunca desenha.</td></tr>
+    <tr><td>19. Lui preferisce giocare a calcio. <button class="audio-link" onclick="playAudio('Lui preferisce giocare a calcio.')">🔊</button></td><td><span class="ipa">/ˈlu.i pre.feˈri.ʃe dʒoˈka.re a ˈkal.tʃo/</span><br><span class="pronuncia-guia">(LÚ-i pre-fe-RÍ-she djo-CÁ-re a CÁL-tcho)</span></td><td>Ele prefere jogar futebol.</td></tr>
+    <tr><td>20. Qualche volta andiamo al parco giochi. <button class="audio-link" onclick="playAudio('Qualche volta andiamo al parco giochi.')">🔊</button></td><td><span class="ipa">/ˈkwal.ke ˈvɔl.ta anˈdja.mo al ˈpar.ko ˈdʒɔ.ki/</span><br><span class="pronuncia-guia">(QUÁL-ke VÓL-ta an-DIÁ-mo al PÁR-co DJÓ-ki)</span></td><td>Às vezes vamos ao parquinho.</td></tr>
+    <tr><td>21. Ai bambini piace molto l'altalena. <button class="audio-link" onclick="playAudio('Ai bambini piace molto l\'altalena.')">🔊</button></td><td><span class="ipa">/ai bamˈbi.ni ˈpja.tʃe ˈmol.to lal.taˈle.na/</span><br><span class="pronuncia-guia">(Ái bam-BÍ-ni PIÁ-tche MÓL-to lal-ta-LÊ-na)</span></td><td>As crianças gostam muito do balanço.</td></tr>
+    <tr><td>22. E amano anche lo scivolo. <button class="audio-link" onclick="playAudio('E amano anche lo scivolo.')">🔊</button></td><td><span class="ipa">/e ˈa.ma.no ˈaŋ.ke lo ˈʃi.vo.lo/</span><br><span class="pronuncia-guia">(E Á-ma-no ÁN-ke lo SHÍ-vo-lo)</span></td><td>E elas amam também o escorregador.</td></tr>
+    <tr><td>23. La sera, sono sempre molto stanchi. <button class="audio-link" onclick="playAudio('La sera, sono sempre molto stanchi.')">🔊</button></td><td><span class="ipa">/la ˈse.ra ˈso.no ˈsɛm.pre ˈmol.to ˈstaŋ.ki/</span><br><span class="pronuncia-guia">(La SÊ-ra, SÔ-no SÊM-pre MÓL-to STÁN-qui)</span></td><td>À noite, eles estão sempre muito cansados.</td></tr>
+    <tr><td>24. Di solito cenano alle sette e mezza. <button class="audio-link" onclick="playAudio('Di solito cenano alle sette e mezza.')">🔊</button></td><td><span class="ipa">/di ˈsɔ.li.to ˈtʃe.na.no ˈal.le ˈsɛt.te e ˈmɛd.dza/</span><br><span class="pronuncia-guia">(Di SÓ-li-to TCHÊ-na-no ÁL-le SÉT-te e MÉ-dza)</span></td><td>Geralmente eles jantam às sete e meia.</td></tr>
+    <tr><td>25. Dopo cena, leggiamo una favola. <button class="audio-link" onclick="playAudio('Dopo cena, leggiamo una favola.')">🔊</button></td><td><span class="ipa">/ˈdɔ.po ˈtʃe.na ledˈdʒa.mo ˈu.na ˈfa.vo.la/</span><br><span class="pronuncia-guia">(DÔ-po TCHÊ-na le-DJÁ-mo Ú-na FÁ-vo-la)</span></td><td>Depois do jantar, lemos um conto de fadas.</td></tr>
+    <tr><td>26. I bambini vanno a letto alle nove. <button class="audio-link" onclick="playAudio('I bambini vanno a letto alle nove.')">🔊</button></td><td><span class="ipa">/i bamˈbi.ni ˈvan.no a ˈlɛt.to ˈal.le ˈnɔ.ve/</span><br><span class="pronuncia-guia">(I bam-BÍ-ni VÁN-no a LÉT-to ÁL-le NÓ-ve)</span></td><td>As crianças vão para a cama às nove.</td></tr>
+    <tr><td>27. L'insegnante di mio figlio è molto brava. <button class="audio-link" onclick="playAudio('L\'insegnante di mio figlio è molto brava.')">🔊</button></td><td><span class="ipa">/lin.seɲˈɲan.te di ˈmi.o ˈfiʎ.ʎo ɛ ˈmol.to ˈbra.va/</span><br><span class="pronuncia-guia">(Lin-se-NHÁN-te di MÍ-o FÍ-lho é MÓL-to BRÁ-va)</span></td><td>A professora do meu filho é muito boa.</td></tr>
+    <tr><td>28. Lei insegna la matematica e le scienze. <button class="audio-link" onclick="playAudio('Lei insegna la matematica e le scienze.')">🔊</button></td><td><span class="ipa">/ˈlɛi inˈseɲ.ɲa la ma.teˈma.ti.ka e le ʃiˈɛn.tse/</span><br><span class="pronuncia-guia">(Léi in-SÊ-nha la ma-te-MÁ-ti-ca e le shi-ÊN-tse)</span></td><td>Ela ensina matemática e ciências.</td></tr>
+    <tr><td>29. I bambini raramente sono tranquilli. <button class="audio-link" onclick="playAudio('I bambini raramente sono tranquilli.')">🔊</button></td><td><span class="ipa">/i bamˈbi.ni ra.raˈmen.te ˈso.no tranˈkwil.li/</span><br><span class="pronuncia-guia">(I bam-BÍ-ni ra-ra-MÊN-te SÔ-no tran-QUÍL-li)</span></td><td>As crianças raramente são calmas.</td></tr>
+    <tr><td>30. Sono spesso rumorosi. <button class="audio-link" onclick="playAudio('Sono spesso rumorosi.')">🔊</button></td><td><span class="ipa">/ˈso.no ˈspes.so ru.moˈro.zi/</span><br><span class="pronuncia-guia">(SÔ-no SPÉS-so ru-mo-RÔ-zi)</span></td><td>Eles são frequentemente barulhentos.</td></tr>
+    <tr><td>31. Mia figlia non vuole mai mangiare la verdura. <button class="audio-link" onclick="playAudio('Mia figlia non vuole mai mangiare la verdura.')">🔊</button></td><td><span class="ipa">/ˈmi.a ˈfiʎ.ʎa non ˈvwɔ.le ˈmai manˈdʒa.re la verˈdu.ra/</span><br><span class="pronuncia-guia">(MÍ-a FÍ-lha non VUÔ-le MÁI man-DJÁ-re la ver-DÚ-ra)</span></td><td>Minha filha nunca quer comer verdura.</td></tr>
+    <tr><td>32. Ogni tanto le preparo una zuppa. <button class="audio-link" onclick="playAudio('Ogni tanto le preparo una zuppa.')">🔊</button></td><td><span class="ipa">/ˈoɲ.ɲi ˈtan.to le preˈpa.ro ˈu.na ˈdzup.pa/</span><br><span class="pronuncia-guia">(Ô-nhi TÁN-to le pre-PÁ-ro Ú-na DZÚP-pa)</span></td><td>De vez em quando eu preparo uma sopa para ela.</td></tr>
+    <tr><td>33. La scuola finisce a giugno. <button class="audio-link" onclick="playAudio('La scuola finisce a giugno.')">🔊</button></td><td><span class="ipa">/la ˈskwɔ.la fiˈni.ʃe a ˈdʒuɲ.ɲo/</span><br><span class="pronuncia-guia">(La SKUÔ-la fi-NÍ-she a DJÚ-nho)</span></td><td>A escola termina em junho.</td></tr>
+    <tr><td>34. Poi ci sono tre mesi di vacanza. <button class="audio-link" onclick="playAudio('Poi ci sono tre mesi di vacanza.')">🔊</button></td><td><span class="ipa">/ˈpɔi tʃi ˈso.no tre ˈme.zi di vaˈkan.tsa/</span><br><span class="pronuncia-guia">(Pói tchi SÔ-no tré MÊ-zi di va-CÁN-tsa)</span></td><td>Depois há três meses de férias.</td></tr>
+    <tr><td>35. Non vado quasi mai a prenderli a scuola. <button class="audio-link" onclick="playAudio('Non vado quasi mai a prenderli a scuola.')">🔊</button></td><td><span class="ipa">/non ˈva.do ˈkwa.zi ˈmai a ˈprɛn.der.li a ˈskwɔ.la/</span><br><span class="pronuncia-guia">(Non VÁ-do QUÁ-zi MÁI a PRÊN-der-li a SKUÔ-la)</span></td><td>Eu quase nunca vou buscá-los na escola.</td></tr>
+    <tr><td>36. Di solito va mio marito. <button class="audio-link" onclick="playAudio('Di solito va mio marito.')">🔊</button></td><td><span class="ipa">/di ˈsɔ.li.to va ˈmi.o maˈri.to/</span><br><span class="pronuncia-guia">(Di SÓ-li-to vá MÍ-o ma-RÍ-to)</span></td><td>Geralmente meu marido vai.</td></tr>
+    <tr><td>37. Qualche volta i bambini litigano. <button class="audio-link" onclick="playAudio('Qualche volta i bambini litigano.')">🔊</button></td><td><span class="ipa">/ˈkwal.ke ˈvɔl.ta i bamˈbi.ni ˈli.ti.ɡa.no/</span><br><span class="pronuncia-guia">(QUÁL-ke VÓL-ta i bam-BÍ-ni LÍ-ti-ga-no)</span></td><td>Às vezes as crianças brigam.</td></tr>
+    <tr><td>38. Ma dopo cinque minuti fanno sempre pace. <button class="audio-link" onclick="playAudio('Ma dopo cinque minuti fanno sempre pace.')">🔊</button></td><td><span class="ipa">/ma ˈdɔ.po ˈtʃiŋ.kwe miˈnu.ti ˈfan.no ˈsɛm.pre ˈpa.tʃe/</span><br><span class="pronuncia-guia">(Ma DÔ-po TCHÍN-que mi-NÚ-ti FÁN-no SÊM-pre PÁ-tche)</span></td><td>Mas depois de cinco minutos elas sempre fazem as pazes.</td></tr>
+    <tr><td>39. I nonni vengono a trovarci una volta alla settimana. <button class="audio-link" onclick="playAudio('I nonni vengono a trovarci una volta alla settimana.')">🔊</button></td><td><span class="ipa">/i ˈnɔn.ni ˈvɛŋ.ɡo.no a troˈvar.tʃi ˈu.na ˈvɔl.ta ˈal.la set.tiˈma.na/</span><br><span class="pronuncia-guia">(I NÓN-ni VÊN-go-no a tro-VÁR-tchi Ú-na VÓL-ta ÁL-la set-ti-MÁ-na)</span></td><td>Os avós vêm nos visitar uma vez por semana.</td></tr>
+    <tr><td>40. E portano sempre dei dolci. <button class="audio-link" onclick="playAudio('E portano sempre dei dolci.')">🔊</button></td><td><span class="ipa">/e ˈpɔr.ta.no ˈsɛm.pre dei ˈdol.tʃi/</span><br><span class="pronuncia-guia">(E PÓR-ta-no SÊM-pre déi DÓL-tchi)</span></td><td>E eles sempre trazem doces.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: La Scuola in Italia</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Il sistema scolastico in Italia ha una struttura ben definita. I bambini, di solito, iniziano con l'asilo nido o la scuola dell'infanzia, che non sono obbligatori. La vera scuola obbligatoria comincia a sei anni con la scuola primaria, che una volta si chiamava "scuola elementare". Dura cinque anni. Le lezioni sono quasi sempre solo di mattina, dal lunedì al venerdì o al sabato, a seconda della scuola. Dopo la scuola primaria, c'è la scuola secondaria di primo grado, che corrisponde agli anni intermedi e dura tre anni. Alla fine di questo ciclo, gli studenti fanno il primo esame importante della loro vita, l' "esame di terza media". Superato l'esame, possono scegliere quale tipo di scuola superiore frequentare. Di solito, i bambini portano un "grembiule", un tipo di uniforme, per promuovere l'uguaglianza. Le vacanze estive sono molto lunghe: iniziano a giugno e finiscono a metà settembre.
+</p>
+<p><strong>Pergunta:</strong> Quando começam as férias de verão para os estudantes italianos?</p>
+<ol type="A">
+  <li>A luglio (em julho).</li>
+  <li>A giugno (em junho).</li>
+  <li>Ad agosto (em agosto).</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Coloque o advérbio na posição correta: "Vado al parco. (spesso)"</li>
+    <li>Reescreva a frase com o advérbio "mai": "Mio fratello mangia gli spinaci."</li>
+    <li>Escolha a expressão correta: "(Qualche volta / Sempre) vado al cinema, forse una volta al mese."</li>
+    <li>Traduza para o italiano: "Geralmente, eu acordo às 7."</li>
+    <li>Complete a frase: "I bambini sono _________ contenti quando giocano." (sempre/raramente)</li>
+    <li>Reescreva a frase com o advérbio "raramente": "Guardo la televisione la sera."</li>
+    <li>Traduza para o italiano: "Ele nunca faz os deveres de casa."</li>
+    <li>Escolha a expressão correta: "Prendo il caffè (di solito / mai) senza zucchero."</li>
+    <li>Complete a frase: "_________ vado a trovare i miei nonni." (Ogni domenica / Mai)</li>
+    <li>Traduza para o italiano: "Às vezes como fora."</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: As Letras "Gêmeas" P e B</h4>
+  <p>As letras P e B têm sons muito distintos em italiano, e a diferença é marcada pela vibração (ou ausência dela) das cordas vocais. Dominar essa diferença é importante para não confundir palavras.</p>
+  <ul>
+    <li><strong>P (Surda / "Sorda"):</strong> O som é produzido sem vibração das cordas vocais. É um som "seco", como um pequeno sopro. Pense em palavras como <strong>p</strong>ane, <strong>p</strong>adre, <strong>p</strong>orta.</li>
+    <li><strong>B (Sonora):</strong> O som é produzido com vibração das cordas vocais. Se você colocar a mão na garganta ao dizer "B", sentirá uma vibração. Pense em palavras como <strong>b</strong>ambino, <strong>b</strong>ello, <strong>b</strong>anca.</li>
+  </ul>
+   <p>A diferença é a mesma que temos em português, mas em italiano é crucial ser preciso. Tente dizer em voz alta: `palla` (bola) e `balla` (ele/ela dança). Sinta a diferença na sua boca e garganta!</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Le Vacanze Estive (As Férias de Verão)</h4>
+  <p>Uma das características mais marcantes da rotina escolar italiana são as longas férias de verão. A escola termina no início de junho e recomeça apenas em meados de setembro. São três meses inteiros de férias! Durante este período, é tradição que as crianças recebam os "compiti delle vacanze" (deveres de férias), geralmente um livro com exercícios de todas as matérias para garantir que não se esqueçam do que aprenderam. Para os pais que trabalham, organizar três meses de atividades para os filhos é um grande desafio, e por isso são muito populares os "centri estivi", que são colônias de férias organizadas por paróquias, prefeituras ou clubes esportivos.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>O vocabulário da <strong>escola e das brincadeiras</strong> é útil para descrever a rotina das crianças.</li>
+  <li>As <strong>expressões de frequência</strong> (<em>sempre, spesso, di solito, qualche volta, raramente, mai</em>) nos ajudam a descrever hábitos e rotinas.</li>
+  <li>A maioria dos advérbios de frequência vem <strong>depois do verbo</strong> (ex: <em>Gioco spesso</em>).</li>
+  <li>Lembre-se da dupla negação com <strong>mai</strong>: <strong>Non</strong> vado <strong>mai</strong>. (Eu nunca vou).</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Descreva a sua rotina escolar quando você era criança em 4 frases. Use pelo menos quatro expressões de frequência diferentes. Exemplo: <em>"Andavo sempre a scuola a piedi. A ricreazione, giocavo spesso con i miei amici. Raramente facevo i compiti subito. Non copiavo mai durante le verifiche!"</em>. <em>In bocca al lupo!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>B</strong> (A giugno (em junho).)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>Vado spesso al parco.</li>
+    <li>Mio fratello non mangia mai gli spinaci.</li>
+    <li>Qualche volta</li>
+    <li>Di solito, mi sveglio alle 7.</li>
+    <li>sempre</li>
+    <li>Guardo raramente la televisione la sera.</li>
+    <li>Lui non fa mai i compiti.</li>
+    <li>di solito</li>
+    <li>Ogni domenica</li>
+    <li>Qualche volta mangio fuori.</li>
+  </ol>
+</div>
+
+<script>
+    function playAudio(text) {
+        if ('speechSynthesis' in window) {
+            // Cancelar qualquer áudio que esteja tocando
+            window.speechSynthesis.cancel();
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT'; // Define o idioma para Italiano
+            utterance.rate = 0.9; // Velocidade um pouco mais lenta para melhor compreensão
+            
+            window.speechSynthesis.speak(utterance);
+        } else {
+            alert("Desculpe, seu navegador não suporta a funcionalidade de áudio nativa.");
+        }
+    }
+</script>
+
+</body>
+</html>
